@@ -1,0 +1,29 @@
+.appointments {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.appointments th,
+.appointments td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.appointments th {
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.appointments tbody tr:hover {
+  background: #f8fafc;
+}
+
+.appointments tbody tr:last-child td {
+  border-bottom: none;
+}
